@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TestSite</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>TestSite</h1>
+    <p>A dummy website for development & testing</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Features</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+    <h2>Welcome to the Fake Testing Website</h2>
+    <p>This is placeholder text used for layout, UI testing, automation testing, or demo purposes.</p>
+
+    <h3>Test Button</h3>
+    <button class="button" onclick="testClick()">Click Me</button>
+    <p id="output"></p>
+</div>
+
+<footer>
+    © 2025 TestSite — This website is for testing only.
+</footer>
+
+<script>
+function testClick() {
+    document.getElementById("output").innerText = "Button clicked! (Test successful)";
+}
+</script>
+
+</body>
+</html>
